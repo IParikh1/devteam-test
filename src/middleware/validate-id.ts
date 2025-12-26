@@ -10,7 +10,7 @@ const uuidSchema = z.string().uuid('Invalid ID format - must be a valid UUID');
  */
 export const validateId = (
   req: Request,
-  res: Response,
+  _res: Response,
   next: NextFunction
 ): void => {
   const result = uuidSchema.safeParse(req.params.id);

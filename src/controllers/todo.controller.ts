@@ -6,7 +6,7 @@ export class TodoController {
   constructor(private readonly todoService: TodoService) {}
 
   getAll = async (
-    req: Request,
+    _req: Request,
     res: Response,
     next: NextFunction
   ): Promise<void> => {
